@@ -18,6 +18,9 @@ Before you start setting your environment, make sure that VT-x/AMD-v virtualizat
   ``` docker run -d -p 5000:5000 --restart=always --name registry registry:2 ```
 
 ## Build docker image with springboot application
-- clone code from this repo, this repository has Dockerfile, deployment and service yaml files ``` clone  ```
+- clone code from this repo, this repository has Dockerfile, deployment and service yaml files ``` clone  https://github.com/vijayvangapandu/springboot-kubernetes-example.git ```
+- Build and package the code: ``` mvn clean install ```
+- Modify the Dockerfile to change the artifact: ``` ex: ADD target/XXX.war /var/lib/jetty/webapps/ ```
+
 
 
