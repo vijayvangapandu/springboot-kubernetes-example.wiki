@@ -5,4 +5,6 @@ Before you start setting your environment, make sure that VT-x/AMD-v virtualizat
 ```sysctl -a | grep machdep.cpu.features | grep VMX```
 
 ## Prerequisite
-- Install/Update Homebrew : https://brew.sh/
+- Install/Update Homebrew
+  https://brew.sh/
+- 
