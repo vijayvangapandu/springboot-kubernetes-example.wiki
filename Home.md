@@ -17,4 +17,7 @@ Before you start setting your environment, make sure that VT-x/AMD-v virtualizat
 - Setup a local registry, so Kubernetes can pull the image(s) from there
   ``` docker run -d -p 5000:5000 --restart=always --name registry registry:2 ```
 
+## Build docker image with springboot application
+- clone code from this repo, this repository has Dockerfile, deployment and service yaml files ``` clone  ```
+
 
