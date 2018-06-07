@@ -1,8 +1,7 @@
 In this wiki, i am going to walk through the steps to setup minikube on macos and deploy a sample springboot application.
 
-## Prerequisite
-#### Make sure that VT-x/AMD-v virtualization is enabled in BIOS
-Run below command and if you see output, you're good.
+Before you start setting your environment, make sure that VT-x/AMD-v virtualization is enabled in BIOS. Run below command to verify this. If you see output, you are good.
 
 ```sysctl -a | grep machdep.cpu.features | grep VMX```
 
+## Prerequisite
