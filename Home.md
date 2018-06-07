@@ -21,6 +21,29 @@ Before you start setting your environment, make sure that VT-x/AMD-v virtualizat
 - clone code from this repo, this repository has Dockerfile, deployment and service yaml files ``` clone  https://github.com/vijayvangapandu/springboot-kubernetes-example.git ```
 - Build and package the code: ``` mvn clean install ```
 - Modify the Dockerfile to change the artifact: ``` ex: ADD target/XXX.war /var/lib/jetty/webapps/ ```
+- Change your working directory to where the Dockerfile is, in this case it is at same place as pom file
+- Build docker file locally : ``` docker build . --tag inventory ``` this will build image with name "inventory"
+- Publish to local repo: ``` docker tag inventory localhost:5000/inventory:1.0-SNAPSHOT ```
+- Make sure images are in repo with ``` docker images ```
+
+## Deploy workloads to kubernetes
+- Open inventory-deployment.yaml file and change the image to localhost:5000/inventory:1.0-SNAPSHOT
+- Open inventory-service.yaml file and make sure that service name is correct
+- Deploy the workload: ``` kubectl create -f inventory-deployment.yaml ```
+- Create service: ``` kubectl create -f inventory-service.yaml  ```
+- Find the exposed service url by running ``` minikube service inventory --url ``` command
+
+You can also open dashboard with command ``` minikube dashboard ```
+
+## Cleanup
+- Delete deployment: ``` kubectl delete -f inventory-deployment.yaml ```
+- Delete service:    ``` kubectl delete -f inventory-service.yaml ```
+- Stop kubernetes:   ``` minikube stop ```
+- Delete minikube:   ``` minikube delete ```
+- Delete config  :   ``` rm -rf ~/.minikube .kube; ```
+- Uninstall kubectl: ``` brew uninstall kubectl; ```
+- Uninstall other resouces: ``` brew cask uninstall docker virtualbox minikube; ```
+
 
 
 
