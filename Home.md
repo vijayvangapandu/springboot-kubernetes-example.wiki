@@ -11,4 +11,10 @@ Before you start setting your environment, make sure that VT-x/AMD-v virtualizat
 - minikube: Install [minikube](https://github.com/kubernetes/minikube) using ``` brew cask install minikube ```
 - kubectl: Configure [kubectl](https://kubernetes.io/docs/reference/kubectl/overview/) using ``` brew cask install kubectl ```
 
+## Start
+- Start minikue:  ``` minikube start ```
+- Use minikube's built-in docker: ``` eval $(minikube docker-env) ```
+- Setup a local registry, so Kubernetes can pull the image(s) from there
+  ``` docker run -d -p 5000:5000 --restart=always --name registry registry:2 ```
+
 
