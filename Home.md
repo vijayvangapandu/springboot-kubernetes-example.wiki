@@ -5,10 +5,10 @@ Before you start setting your environment, make sure that VT-x/AMD-v virtualizat
 ```sysctl -a | grep machdep.cpu.features | grep VMX```
 
 ## Prerequisite
-- Install/Update [Homebrew](https://brew.sh/) :  ```brew update```
-- virtualbox : Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads) : ``` brew cask install virtualbox ```
-- docker : Install [Docker](https://www.docker.com/) for mac using ``` brew cask install docker ```
-- minikube : Install [minikube](https://github.com/kubernetes/minikube) using ``` brew cask install minikube ```
-- kubectl : Configure [kubectl](https://kubernetes.io/docs/reference/kubectl/overview/) ``` brew cask install kubectl ```
+- Install/Update [Homebrew](https://brew.sh/):  ```brew update```
+- virtualbox: Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads) : ``` brew cask install virtualbox ```
+- docker: Install [Docker](https://www.docker.com/) for mac using ``` brew cask install docker ```
+- minikube: Install [minikube](https://github.com/kubernetes/minikube) using ``` brew cask install minikube ```
+- kubectl: Configure [kubectl](https://kubernetes.io/docs/reference/kubectl/overview/) using ``` brew cask install kubectl ```
 
 
